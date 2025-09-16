@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Previsualisation Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Prévisualisation de l'upload</h1>
+    <label type="file" id="nvFichier">
+
+    <div class="imgVisu">
+        <img src="" alt="img prev" class="imgDw">
+        <span class="txt">Image Visuelle</span>
+    </div>
+
+
+    <script>
+        const nvFichier = document.getElementById('nvFichier');
+        const imgDw = document.querySelector('.imgDw');
+        const txt = document.querySelector('.txt');
+
+        nvFichier.addEventListener('change', function(){
+
+            // console.log(this.files);
+            const fichier = this.files[0];
+
+            if(fichier) {
+
+                const analyseur = new FileReader();
+
+                txt.style.display = "none";
+                imgDw.style.display = "block";
+
+                analyseur.readAsDataURL(fichier);
+
+                analyseur.addEventListener('load', function(){
+
+                    imgDw.setAttribute('src', this.result);
+
+                })
+
+            }
+
+        })
+
+    </script>
+
+</body>
+</html>

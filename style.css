@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 80vh;
+    font-family: sans-serif;
+    background-color:darkblue;
+    color:white;
+}
+h1 {
+    font-size: 25px;
+}
+.imgVisu {
+    width: 300px;
+    min-height: 100px;
+    border: 2px solid #ccc;
+    color: #ccc;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    background-color:red;
+}
+.imgDw {
+    width: 100%;
+    display: none;
+}
